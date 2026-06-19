@@ -7,6 +7,19 @@ the "why" behind the syntax, not just the "how."
 
 ## FILES
 
+## if_else.py
+Practiced building a program of if and else statements to develop a system
+appliccable to my current food manufacturing job that can determine the total 
+weights (celery, carrots) needed for a given batch.
+
+Things I learned:
+- .lower() added to the code allowed a space for users to avoid breaking
+  the code if input was typed with varying capitalization
+- experimented with utilizing both addition and multiplication within a single line
+  total_weight = (celery_boxes * celery_weight) + celery_partials
+- elif statements take place after the previous if statement is proven to be false. it was bad syntax to have
+  the if vegetable.lower() == "carrots":, corrected this to be elif vegetable.lower() == "carrots":
+
 ## list_append.py
 Practiced building a list of lists to represent member records 
 (name, birthday, record number) for a Sunday School attendance 
