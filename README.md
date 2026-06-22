@@ -7,6 +7,14 @@ the "why" behind the syntax, not just the "how."
 
 ## FILES
 
+## budget_calculator.py
+Practiced building a budget calculating program utilizing a series of float input commands and basic math calculation to figure the total amount leftover for savings.
+
+Things I learned:
+- learned that I could use a variable paired with integer within a math equation tithing = income / 10
+- experimented math equations that used only variables to solve for the total expenses
+expenses = utilities + internet + health_insurance + dental_insurance + subscriptions + groceries + gas + phone + tithing
+
 ## if_else.py
 Practiced building a program of if and else statements to develop a system
 appliccable to my current food manufacturing job that can determine the total 
